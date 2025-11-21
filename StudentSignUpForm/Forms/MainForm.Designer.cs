@@ -2,15 +2,11 @@ using System.Windows.Forms;
 
 namespace StudentSignUpForm.Forms
 {
-    /// <summary>
     /// Автор: Момчил Георгиев Цанов, фак. № F113172.
     /// Автоматично генериран файл за декларация на визуалните компоненти.
-    /// </summary>
     partial class MainForm
     {
-        /// <summary>
         /// Премахва неизползваните ресурси.
-        /// </summary>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))

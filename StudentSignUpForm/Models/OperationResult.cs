@@ -1,9 +1,7 @@
 namespace StudentSignUpForm.Models
 {
-    /// <summary>
     /// Автор: Момчил Георгиев Цанов, факултетен номер F113172.
     /// Представя резултат от бизнес операция с флаг за успех и съобщение при грешка.
-    /// </summary>
     public sealed class OperationResult
     {
         private OperationResult(bool success, string message)
@@ -12,17 +10,17 @@ namespace StudentSignUpForm.Models
             Message = message;
         }
 
-        /// <summary>Указва дали операцията е завършила успешно.</summary>
+        /// Указва дали операцията е завършила успешно.
         public bool IsSuccessful { get; }
 
-        /// <summary>Обяснителен текст за успех или грешка.</summary>
+        /// Обяснителен текст за успех или грешка.
         public string Message { get; }
 
-        /// <summary>Създава успешен резултат.</summary>
+        /// Създава успешен резултат.
         public static OperationResult Success(string message = "Успешно записване.") =>
             new(true, message);
 
-        /// <summary>Създава резултат с грешка.</summary>
+        /// Създава резултат с грешка.
         public static OperationResult Failure(string message) =>
             new(false, message);
     }

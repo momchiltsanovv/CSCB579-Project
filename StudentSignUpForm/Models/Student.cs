@@ -3,16 +3,12 @@ using System.Collections.Generic;
 
 namespace StudentSignUpForm.Models
 {
-    /// <summary>
     /// Автор: Момчил Георгиев Цанов, факултетен номер F113172.
     /// Класът представлява домейн модел на студент, поддържащ основните лични данни
     /// и абстракция за заявените учебни дисциплини.
-    /// </summary>
     public sealed class Student
     {
-        /// <summary>
         /// Инициализира нов студент, като гарантира, че всички ключови полета са попълнени.
-        /// </summary>
         public Student(string firstName, string middleName, string lastName, string facultyNumber,
             string email, string phoneNumber)
         {
@@ -25,30 +21,28 @@ namespace StudentSignUpForm.Models
             Courses = new List<Course>();
         }
 
-        /// <summary>Собствено име на студента.</summary>
+        /// Собствено име на студента.
         public string FirstName { get; }
 
-        /// <summary>Бащино име на студента (може да бъде празно).</summary>
+        /// Бащино име на студента (може да бъде празно).
         public string MiddleName { get; }
 
-        /// <summary>Фамилно име на студента.</summary>
+        /// Фамилно име на студента.
         public string LastName { get; }
 
-        /// <summary>Факултетен номер, чрез който студентът е еднозначно идентифициран.</summary>
+        /// Факултетен номер, чрез който студентът е еднозначно идентифициран.
         public string FacultyNumber { get; }
 
-        /// <summary>Служебен имейл за обратна връзка.</summary>
+        /// Служебен имейл за обратна връзка.
         public string Email { get; }
 
-        /// <summary>Телефон за спешна комуникация.</summary>
+        /// Телефон за спешна комуникация.
         public string PhoneNumber { get; }
 
-        /// <summary>Колекция от курсове, които студентът е избрал.</summary>
+        /// Колекция от курсове, които студентът е избрал.
         public List<Course> Courses { get; }
 
-        /// <summary>
         /// Комбинира имената на студента в четим низ.
-        /// </summary>
         public string GetFullName() =>
             string.IsNullOrWhiteSpace(MiddleName)
                 ? $"{FirstName} {LastName}"

@@ -4,15 +4,11 @@ using System.Linq;
 
 namespace StudentSignUpForm.Models
 {
-    /// <summary>
     /// Автор: Момчил Георгиев Цанов, факултетен номер F113172.
     /// Класът моделира една регистрация на студент за избран набор от курсове.
-    /// </summary>
     public sealed class EnrollmentRecord
     {
-        /// <summary>
         /// Конструира регистрация чрез домейн обекти и момент на записване.
-        /// </summary>
         public EnrollmentRecord(Student student, IEnumerable<Course> selectedCourses, DateTime registeredOnUtc)
         {
             Student = student ?? throw new ArgumentNullException(nameof(student));
@@ -20,13 +16,13 @@ namespace StudentSignUpForm.Models
             RegisteredOnUtc = registeredOnUtc;
         }
 
-        /// <summary>Студентът, който се записва.</summary>
+        /// Студентът, който се записва.
         public Student Student { get; }
 
-        /// <summary>Колекция от курсовете, които са заявени.</summary>
+        /// Колекция от курсовете, които са заявени.
         public IReadOnlyCollection<Course> SelectedCourses { get; }
 
-        /// <summary>Момент на регистрация в UTC, използван за отчетност.</summary>
+        /// Момент на регистрация в UTC, използван за отчетност.
         public DateTime RegisteredOnUtc { get; }
     }
 }

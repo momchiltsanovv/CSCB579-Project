@@ -2,28 +2,26 @@ using System.Collections.Generic;
 
 namespace StudentSignUpForm.Models
 {
-    /// <summary>
     /// Автор: Момчил Георгиев Цанов, факултетен номер F113172.
     /// DTO обект, който събира всички стойности от потребителския интерфейс за валидиране.
-    /// </summary>
     public sealed class StudentRegistrationRequest
     {
-        /// <summary>Собствено име.</summary>
+        /// Собствено име.
         public string FirstName { get; set; } = string.Empty;
 
-        /// <summary>Бащино име.</summary>
+        /// Бащино име.
         public string MiddleName { get; set; } = string.Empty;
 
-        /// <summary>Фамилно име.</summary>
+        /// Фамилно име.
         public string LastName { get; set; } = string.Empty;
 
-        /// <summary>Имейл за обратна връзка.</summary>
+        /// Имейл за обратна връзка.
         public string Email { get; set; } = string.Empty;
 
-        /// <summary>Телефонен номер.</summary>
+        /// Телефонен номер.
         public string Phone { get; set; } = string.Empty;
 
-        /// <summary>Списък с идентификатори на избраните курсове.</summary>
+        /// Списък с идентификатори на избраните курсове.
         public List<string> CourseIds { get; set; } = new();
     }
 }
